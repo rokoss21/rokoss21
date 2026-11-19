@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="214" viewBox="0 0 560 214" role="img">
+<title>FACET Standard</title><desc>Typed execution contracts</desc>
+<defs>
+<radialGradient id="l" cx=".7" cy=".5" r=".8"><stop stop-color="#173137"/><stop offset="1" stop-color="#111623"/></radialGradient>
+<pattern id="g" width="17" height="17" patternUnits="userSpaceOnUse"><path d="M17 0H0V17" fill="none" stroke="#91e9db" stroke-opacity=".12"/></pattern>
+<clipPath id="c"><rect x="1" y="1" width="558" height="212" rx="18"/></clipPath>
+</defs><g clip-path="url(#c)">
+<path d="M0 0h560v214H0z" fill="url(#l)"/><path d="M402 0h158v214H402z" fill="url(#g)"/>
+<path d="M29 57h502M402 57v157" stroke="#91e9db" stroke-opacity=".26"/>
+<text x="29" y="37" fill="#91e9db" font-family="DejaVu Sans Mono" font-size="17" letter-spacing="1.5">01 / SPECIFICATION</text>
+<text x="28" y="111" fill="#f5f7ff" font-family="DejaVu Sans" font-size="43" font-weight="bold" letter-spacing="-1.8">FACET Standard</text>
+<text x="30" y="150" fill="#d9e3f2" font-family="DejaVu Sans" font-size="19">Typed execution contracts</text>
+<path d="M30 181h36m444-145h20m-9-8 9 8-9 8" fill="none" stroke="#91e9db" stroke-width="2"/>
+<g fill="none" stroke="#91e9db" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M437 98l38-22 38 22v43l-38 22-38-22zM437 98l38 22 38-22m-38 22v43M475 76l-15 35m15-35 15 35m-53 30 38-21 38 21"/><circle cx="475" cy="120" r="55" stroke-dasharray="1 6" opacity=".55"/></g>
+</g><rect x="1" y="1" width="558" height="212" rx="18" fill="none" stroke="#39465d" stroke-width="1.6"/></svg>

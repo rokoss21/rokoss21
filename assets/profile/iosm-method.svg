@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="214" viewBox="0 0 560 214" role="img">
+<title>IOSM</title><desc>Reproducible system improvement</desc>
+<defs>
+<radialGradient id="l" cx=".7" cy=".5" r=".8"><stop stop-color="#262440"/><stop offset="1" stop-color="#111623"/></radialGradient>
+<pattern id="g" width="17" height="17" patternUnits="userSpaceOnUse"><path d="M17 0H0V17" fill="none" stroke="#c1acff" stroke-opacity=".12"/></pattern>
+<clipPath id="c"><rect x="1" y="1" width="558" height="212" rx="18"/></clipPath>
+</defs><g clip-path="url(#c)">
+<path d="M0 0h560v214H0z" fill="url(#l)"/><path d="M402 0h158v214H402z" fill="url(#g)"/>
+<path d="M29 57h502M402 57v157" stroke="#c1acff" stroke-opacity=".26"/>
+<text x="29" y="37" fill="#c1acff" font-family="DejaVu Sans Mono" font-size="17" letter-spacing="1.5">02 / METHODOLOGY</text>
+<text x="28" y="111" fill="#f5f7ff" font-family="DejaVu Sans" font-size="43" font-weight="bold" letter-spacing="-1.8">IOSM</text>
+<text x="30" y="150" fill="#d9e3f2" font-family="DejaVu Sans" font-size="19">Reproducible system improvement</text>
+<path d="M30 181h36m444-145h20m-9-8 9 8-9 8" fill="none" stroke="#c1acff" stroke-width="2"/>
+<g fill="none" stroke="#c1acff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M446 99a37 37 0 0 1 61 6m0 0-3-15m3 15-15-2m11 37a37 37 0 0 1-62-8m0 0 2 16m-2-16 15 3"/><path d="m465 120 7 7 14-15"/><circle cx="475" cy="120" r="55" stroke-dasharray="1 6" opacity=".55"/></g>
+</g><rect x="1" y="1" width="558" height="212" rx="18" fill="none" stroke="#39465d" stroke-width="1.6"/></svg>

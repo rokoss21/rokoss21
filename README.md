@@ -31,11 +31,18 @@ Now try `{"query":42}`. The input declares a string. Compare the result with the
 
 [Quick start: copy both example files](https://github.com/rokoss21/facet-compiler#quick-start-2-minutes) · [Execution model](https://github.com/rokoss21/facet-compiler/blob/master/docs/15-execution-model.md)
 
+## Behind the stack
+
+<p>
+<a href="https://github.com/rokoss21/facet-standard"><img src="./assets/profile/facet-standard.png" alt="FACET Standard: Typed execution contracts" width="48%"></a>
+<a href="https://github.com/rokoss21/IOSM"><img src="./assets/profile/iosm-method.png" alt="IOSM: Reproducible system improvement" width="48%"></a><br>
+<a href="https://github.com/rokoss21/swarm-iosm"><img src="./assets/profile/swarm-iosm.png" alt="Swarm-IOSM: Parallel agents for Claude Code" width="48%"></a>
+</p>
+
 <details>
-<summary><strong>More of the stack</strong></summary>
+<summary><strong>More integrations</strong></summary>
 
 - [FACET MCP](https://github.com/rokoss21/FACET_mcp): the MCP integration layer for contract-based execution.
-- [Swarm-IOSM](https://github.com/rokoss21/swarm-iosm): parallel agent work with file locks and quality gates.
 - [RMCP](https://github.com/rokoss21/rmcp-protocol): distributed coordination.
 - [FACET FSSG](https://github.com/rokoss21/FACET-FSSG): a static-site generator built on canonical JSON.
 

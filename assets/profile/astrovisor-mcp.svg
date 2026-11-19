@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="214" viewBox="0 0 560 214" role="img">
+<title>AstroVisor MCP</title><desc>Astrology API for AI clients</desc>
+<defs>
+<radialGradient id="l" cx=".7" cy=".5" r=".8"><stop stop-color="#34283a"/><stop offset="1" stop-color="#111623"/></radialGradient>
+<pattern id="g" width="17" height="17" patternUnits="userSpaceOnUse"><path d="M17 0H0V17" fill="none" stroke="#f2ce8b" stroke-opacity=".12"/></pattern>
+<clipPath id="c"><rect x="1" y="1" width="558" height="212" rx="18"/></clipPath>
+</defs><g clip-path="url(#c)">
+<path d="M0 0h560v214H0z" fill="url(#l)"/><path d="M402 0h158v214H402z" fill="url(#g)"/>
+<path d="M29 57h502M402 57v157" stroke="#f2ce8b" stroke-opacity=".26"/>
+<text x="29" y="37" fill="#f2ce8b" font-family="DejaVu Sans Mono" font-size="17" letter-spacing="1.5">04 / MCP SERVER</text>
+<text x="28" y="111" fill="#f5f7ff" font-family="DejaVu Sans" font-size="43" font-weight="bold" letter-spacing="-1.8">AstroVisor MCP</text>
+<text x="30" y="150" fill="#d9e3f2" font-family="DejaVu Sans" font-size="19">Astrology API for AI clients</text>
+<path d="M30 181h36m444-145h20m-9-8 9 8-9 8" fill="none" stroke="#f2ce8b" stroke-width="2"/>
+<g fill="none" stroke="#f2ce8b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><circle cx="475" cy="120" r="55" stroke-dasharray="1 6" opacity=".55"/><ellipse cx="475" cy="120" rx="48" ry="20" transform="rotate(-32 475 120)" opacity=".75"/><path d="M475 96l6 18 18 6-18 6-6 18-6-18-18-6 18-6z"/><circle cx="511" cy="91" r="4" fill="#f2ce8b"/><circle cx="439" cy="150" r="2" fill="#f2ce8b"/></g>
+</g><rect x="1" y="1" width="558" height="212" rx="18" fill="none" stroke="#39465d" stroke-width="1.6"/></svg>

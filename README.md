@@ -37,6 +37,7 @@ Now try `{"query":42}`. The input declares a string. Compare the result with the
 <a href="https://github.com/rokoss21/facet-standard"><img src="./assets/profile/facet-standard.png" alt="FACET Standard: Typed execution contracts" width="48%"></a>
 <a href="https://github.com/rokoss21/IOSM"><img src="./assets/profile/iosm-method.png" alt="IOSM: Reproducible system improvement" width="48%"></a><br>
 <a href="https://github.com/rokoss21/swarm-iosm"><img src="./assets/profile/swarm-iosm.png" alt="Swarm-IOSM: Parallel agents for Claude Code" width="48%"></a>
+<a href="https://github.com/rokoss21/astrovisor-mcp"><img src="./assets/profile/astrovisor-mcp.png" alt="AstroVisor MCP: Astrology API for AI clients" width="48%"></a>
 </p>
 
 <details>

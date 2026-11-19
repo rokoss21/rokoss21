@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="430" viewBox="0 0 1320 430" role="img">
+<title>Emil Rokossovskiy — AI Systems Architect</title>
+<desc>The personal Rokoss emblem beside the name and focus: Agent Runtimes and Execution Control.</desc>
+<defs>
+  <linearGradient id="ink" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
+    <stop stop-color="#090f20"/><stop offset=".48" stop-color="#080b13"/><stop offset="1" stop-color="#10121b"/>
+  </linearGradient>
+  <radialGradient id="blue" cx=".5" cy=".5" r=".5">
+    <stop stop-color="#2d54ff" stop-opacity=".56"/><stop offset=".39" stop-color="#233ae3" stop-opacity=".31"/><stop offset=".76" stop-color="#141e7e" stop-opacity=".11"/><stop offset="1" stop-color="#141e7e" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="metal" x1="0" y1="0" x2=".36" y2="1" gradientUnits="objectBoundingBox">
+    <stop stop-color="#fff"/><stop offset=".67" stop-color="#f7f9ff"/><stop offset="1" stop-color="#b4c5ff"/>
+  </linearGradient>
+  <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0" gradientUnits="objectBoundingBox">
+    <stop stop-color="#4067ff" stop-opacity="0"/><stop offset=".38" stop-color="#7899ff" stop-opacity=".47"/><stop offset="1" stop-color="#4067ff" stop-opacity="0"/>
+  </linearGradient>
+  <clipPath id="clip"><rect width="1320" height="430" rx="8"/></clipPath>
+  <g id="mark" stroke-width="21">
+    <circle fill="none" cx="320" cy="325" r="204"/>
+    <path fill="none" d="M320 56 85 461H555Z" stroke-linejoin="miter"/>
+    <circle fill="none" cx="321" cy="322" r="85.5"/>
+    <path fill="none" d="m205 252 45 27m185-27-43 27m-71 129v53"/>
+    <path d="M320 30 273 112h94ZM66 471l48-85 49 85Zm508 0-48-85-49 85Z" stroke="none"/>
+  </g>
+  <filter id="soft" x="-.3" y="-.3" width="1.6" height="1.6"><feGaussianBlur stdDeviation="13"/></filter>
+</defs>
+<g clip-path="url(#clip)">
+  <path d="M0 0h1320v430H0z" fill="url(#ink)"/>
+  <ellipse cx="227" cy="247" rx="442" ry="279" fill="url(#blue)"/>
+  <path d="M-160 521 318-99h160L60 521z" fill="#4a67ff" opacity=".055"/>
+  <path d="M-125 521 336-99h46L-33 521z" fill="#667dff" opacity=".079"/>
+  <path d="M-4 420 337-9" stroke="#8294ff" opacity=".21"/>
+  <path d="M33 377h428" stroke="url(#beam)"/>
+  <path d="M0 0h320l-7 3H0z" fill="#6385ff"/>
+  <path d="M7 429h1306" stroke="#8799cb" stroke-opacity=".22"/>
+  <g transform="translate(47 42) scale(.55)">
+    <use href="#mark" xlink:href="#mark" xmlns:xlink="http://www.w3.org/1999/xlink" fill="#335dff" stroke="#416cff" filter="url(#soft)" opacity=".83"/>
+    <use href="#mark" xlink:href="#mark" xmlns:xlink="http://www.w3.org/1999/xlink" fill="url(#metal)" stroke="url(#metal)"/>
+  </g>
+  <path d="M439 74v279" stroke="#7886ad" stroke-opacity=".32"/>
+  <path d="M439 74v33" stroke="#7394ff" stroke-width="2"/>
+  <g transform="translate(493 0)">
+    <text x="1" y="91" fill="#9cb1ff" font-family="DejaVu Sans Mono" font-size="18" letter-spacing="3.8">@ROKOSS21</text>
+    <g fill="#f8f9fe" font-family="Open Sans" font-weight="800" letter-spacing="-3.1">
+      <text x="-5" y="175" font-size="72">EMIL</text>
+      <text x="-5" y="252" font-size="80">ROKOSSOVSKIY</text>
+    </g>
+    <text x="0" y="309" fill="#c1ceff" font-family="Open Sans" font-weight="600" font-size="30">AI Systems Architect</text>
+    <text x="1" y="350" fill="#a3adbf" font-family="Open Sans" font-size="23">Agent Runtimes &amp; Execution Control</text>
+  </g>
+</g>
+</svg>

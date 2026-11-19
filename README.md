@@ -1,4 +1,4 @@
-<img src="./assets/profile/hero.png" alt="Emil Rokossovskiy, AI Systems Architect. Agent Runtimes and Execution Control." width="1120">
+<img src="./assets/profile/hero-rokoss.webp" alt="Emil Rokossovskiy, AI Systems Architect. Agent Runtimes and Execution Control." width="1320">
 
 I build compilers and runtimes that make the rules for AI agents explicit: what inputs they accept, what policies govern their work, and how engineers verify the result.
 

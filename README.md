@@ -2,7 +2,7 @@
 
 I build compilers and runtimes that make the rules for AI agents explicit: what inputs they accept, what policies govern their work, and how engineers verify the result.
 
-**[Try FACET](#try-facet)** · **[Explore IOSM CLI](https://github.com/rokoss21/iosm-cli)** · [Writing](https://rokoss21.tech) · [LinkedIn](https://www.linkedin.com/in/rokoss/)
+**[Try FACET](#try-facet)** · **[Explore IOSM CLI](https://github.com/rokoss21/iosm-cli)** · [Writing](https://rokoss21.com/) · [LinkedIn](https://www.linkedin.com/in/rokoss/)
 
 ## Selected work
 
